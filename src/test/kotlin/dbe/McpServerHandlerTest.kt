@@ -76,7 +76,8 @@ class McpServerHandlerTest {
             "alpha, NULL, 'sql' argument is required",
             "missing, SELECT 1, Database 'missing' not found",
         ],
-        nullValues = ["NULL"]
+        nullValues = ["NULL"],
+        quoteCharacter = '"'
     )
     fun `handleQuery reports argument and lookup errors`(database: String?, sql: String?, expected: String) {
         val config = configFile("alpha")
