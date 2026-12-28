@@ -23,7 +23,7 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <kotlin.version>2.5.0</kotlin.version>
-        <jackson.version>3.3.0</jackson.version>
+        <jackson.version>3.3.1</jackson.version>
         <mcp.version>2.2.0</mcp.version>
         <main.class>dbe.MainKt</main.class>
     </properties>
